@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MGM – Conseil & Formation · Catalogue 2025</title>
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: {} } }
+    </script>
+  </head>
+  <body class="bg-white text-slate-900">
+    <div id="root"></div>
+
+    <!-- React & ReactDOM UMD -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+
+    <script type="text/javascript">
+      const e = React.createElement;
+
+      function MGMLanding() {
+        return (
+          e('div', {className: 'min-h-screen bg-white text-slate-900'}, [
+            e('header', {className:'sticky top-0 z-30 backdrop-blur bg-white/75 border-b border-violet-200'}, 
+              e('div', {className:'max-w-6xl mx-auto px-4 py-3 flex items-center justify-between'}, 
+                e('div', {className:'flex items-center gap-3'}, [
+                  e('div', {className:'h-9 w-9 rounded-xl bg-violet-600 text-white grid place-items-center font-bold'}, 'M'),
+                  e('div', null, [
+                    e('div', {className:'text-lg font-semibold leading-tight text-violet-800'}, 'MGM – Conseil & Formation'),
+                    e('div', {className:'text-xs text-violet-500'}, 'Catalogue 2025')
+                  ])
+                ])
+              )
+            ),
+
+            e('section', {className:'relative overflow-hidden'}, [
+              e('div', {className:'absolute inset-0 bg-gradient-to-br from-violet-50 via-white to-violet-100'}),
+              e('div', {className:'max-w-6xl mx-auto px-4 pt-14 pb-16 relative'}, 
+                e('div', {className:'grid md:grid-cols-2 gap-10 items-center'}, [
+                  e('div', null, [
+                    e('h1', {className:'text-3xl md:text-5xl font-bold leading-[1.15] tracking-tight text-violet-900'}, 'Formations, Audits & Conseils, Coaching'),
+                    e('p', {className:'mt-4 text-violet-700 text-lg'}, 'Des formations pratiques et une expertise opérationnelle dédiées aux acteurs du sanitaire, social et médico‑social.'),
+                    e('div', {className:'mt-6 flex flex-wrap gap-3 text-sm text-violet-700'}, [
+                      e('a', {href:'mailto:maudguillet.mgm@outlook.fr', className:'px-5 py-3 rounded-2xl bg-violet-700 text-white font-medium shadow hover:bg-violet-800 focus:outline-none focus:ring-2 focus:ring-violet-400', 'aria-label':'Envoyer un e-mail à MGM'}, 'maudguillet.mgm@outlook.fr'),
+                      e('a', {href:'tel:+33686976252', className:'px-5 py-3 rounded-2xl border border-violet-300 font-medium bg-violet-50 hover:bg-violet-100 focus:outline-none focus:ring-2 focus:ring-violet-300', 'aria-label':'Appeler MGM au 06 86 97 62 52'}, '06 86 97 62 52')
+                    ]),
+                    e('div', {className:'mt-6 flex flex-wrap gap-2 text-xs'}, [
+                      e('span', {className:'px-3 py-1 rounded-full bg-violet-100 border border-violet-200 text-violet-700'}, 'Présentiel'),
+                      e('span', {className:'px-3 py-1 rounded-full bg-violet-100 border border-violet-200 text-violet-700'}, 'Inter / Intra'),
+                      e('span', {className:'px-3 py-1 rounded-full bg-violet-100 border border-violet-200 text-violet-700'}, 'Adaptée aux situations de handicap')
+                    ])
+                  ]),
+                  e('div', {className:'relative'}, 
+                    e('div', {className:'rounded-3xl border border-violet-200 p-6 shadow-sm bg-white'}, [
+                      e('div', {className:'text-sm font-semibold text-violet-600'}, 'Exemples de thématiques'),
+                      e('ul', {className:'mt-3 space-y-2 text-sm text-violet-700'}, [
+                        'Droits des résidents & pratiques professionnelles',
+                        'Fin de vie & maintien de l’autonomie',
+                        'Bientraitance & coopération avec les familles',
+                        'Gestion des conflits & management',
+                        'Risque infectieux & hygiène',
+                        'Préparation à l’évaluation HAS',
+                        'IA & fonctions supports : leviers de performance',
+                      ].map((t,i)=> e('li', {key:i}, '• '+t)))
+                    ])
+                  )
+                ])
+              )
+            ]),
+
+            e('section', {className:'border-y border-violet-200 bg-violet-50/60'}, 
+              e('div', {className:'max-w-6xl mx-auto px-4 py-6 text-sm text-violet-700'}, 
+                e('div', {className:'flex flex-wrap items-center gap-3'}, [
+                  e('span', {className:'font-medium text-violet-800'}, 'Ils nous font confiance :'),
+                  e('span', null, 'Domitys'),
+                  e('span', null, 'Fondation Chabrand-Thibault'),
+                  e('span', null, 'Les Diaconesses de Reuilly'),
+                  e('span', null, 'UDAF 65'),
+                  e('span', null, 'Gérontim'),
+                  e('span', null, 'AGEVAL Formation')
+                ])
+              )
+            ),
+
+            e('section', {className:'max-w-6xl mx-auto px-4 py-16'}, [
+              e('h2', {className:'text-2xl font-bold text-violet-800 mb-8'}, 'Nos prestations'),
+              e('div', {className:'grid md:grid-cols-3 gap-6'}, [
+                { title: "Formations", desc: "Catalogues sur‑mesure, études de cas & mises en situation. Publics : EHPAD, SAD, SSIAD, résidences autonomie, MAS, FAM, centres sociaux…" },
+                { title: "Audits & Conseils", desc: "Diagnostic organisationnel, gestion des risques, qualité, rédaction de CPOM & projets d’établissement, préparation à l’évaluation HAS." },
+                { title: "Coaching", desc: "Accompagnement des équipes encadrantes, leadership, conduite du changement, dynamique de coopération et communication." }
+              ].map((c,i)=> 
+                e('div', {key:i, className:'rounded-3xl border border-violet-200 p-6 shadow-sm bg-white'}, [
+                  e('h3', {className:'text-lg font-semibold text-violet-800'}, c.title),
+                  e('p', {className:'mt-2 text-sm text-violet-700'}, c.desc)
+                ])
+              ))
+            ]),
+
+            e('section', {className:'max-w-6xl mx-auto px-4 py-16'}, 
+              e('div', {className:'rounded-3xl border border-violet-200 p-6 shadow-sm bg-white'}, [
+                e('h2', {className:'text-2xl font-bold text-violet-800'}, 'Notre méthodologie'),
+                e('ol', {className:'mt-4 grid md:grid-cols-4 gap-6 text-sm'}, [
+                  'Exprimez votre besoin',
+                  'Définition des acteurs & calendrier',
+                  'Accompagnement',
+                  'Évaluation & feed‑back'
+                ].map((step,i)=> 
+                  e('li', {key:i, className:'p-4 rounded-2xl bg-violet-50 border border-violet-200'}, [
+                    e('div', {className:'text-xs font-semibold text-violet-600'}, 'Étape '+(i+1)),
+                    e('div', {className:'font-semibold text-violet-800'}, step)
+                  ])
+                ))
+              ])
+            ),
+
+            e('section', {className:'max-w-6xl mx-auto px-4 pb-16'}, [
+              e('h2', {className:'text-2xl font-bold text-violet-800'}, 'Tarifs'),
+              e('div', {className:'mt-6 grid md:grid-cols-3 gap-6'}, [
+                ["Intra", "à partir de 1100€", "/ jour – 8 à 12 stagiaires"],
+                ["Inter", "à partir de 110€", "/ jour / stagiaire – base 10 stagiaires"],
+                ["Audit / Conseils / Coaching", "Sur devis", "Déplacements inclus."]
+              ].map((t,i)=> 
+                e('div', {key:i, className:'rounded-3xl border border-violet-200 p-6 shadow-sm bg-white'}, [
+                  e('div', {className:'text-sm font-semibold text-violet-600'}, t[0]),
+                  e('div', {className:'mt-1 text-3xl font-bold text-violet-800'}, t[1]),
+                  e('p', {className:'mt-2 text-sm text-violet-700'}, t[2])
+                ])
+              ))
+            ]),
+
+            e('footer', {className:'border-t border-violet-200 py-8 text-center text-xs text-violet-600'}, '© '+(new Date().getFullYear())+' MGM – Conseil & Formation · Catalogue 2025')
+          ])
+        );
+      }
+
+      const root = ReactDOM.createRoot(document.getElementById('root'));
+      root.render(React.createElement(MGMLanding));
+    </script>
+  </body>
+</html>
